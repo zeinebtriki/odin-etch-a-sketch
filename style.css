@@ -1,0 +1,70 @@
+
+
+* {
+    font-family: Roboto;
+    margin : 0;
+}
+
+body{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgb(166, 192, 191);
+}
+.title{
+    font-size: 40px;
+    color: rgb(7, 93, 111);
+    font-weight: 800;
+    padding : 50px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    height : 600px;
+    width: 600px;
+    border: 10px solid rgb(7, 93, 111) ;
+    background-color: rgb(216, 237, 236);
+}
+
+.row{
+    flex-grow: 1;
+    display: flex;
+    padding: 0px;
+    border-width: 0px;
+    background-color: rgb(216, 237, 236);
+}
+
+.square{
+    flex-grow: 1;
+    padding: 0px;
+    border-width: 0px;
+    background-color: rgb(216, 237, 236);
+}
+
+.visited{
+    background-color: rgb(28, 43, 137);
+}
+
+button{
+    color:white;
+    border:2px solid rgb(216, 237, 236);
+    text-align: center;
+    padding : 15px;
+    border-radius: 15px;
+    border-width: 5px;
+    background-color:rgb(7, 93, 111);
+    outline-style: none !important;
+    font-size : 20px;
+}
+
+.buttons{
+    display: flex;
+    width : 600px;
+    justify-content: space-evenly;
+}
+
+
+
