@@ -44,9 +44,6 @@ body{
     background-color: rgb(216, 237, 236);
 }
 
-.visited{
-    background-color: rgb(28, 43, 137);
-}
 
 button{
     color:white;
@@ -62,8 +59,13 @@ button{
 
 .buttons{
     display: flex;
+    flex-wrap: wrap;
     width : 600px;
     justify-content: space-evenly;
+}
+
+.activated{
+    background-color: rgb(118, 174, 155);
 }
 
 
