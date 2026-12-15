@@ -55,13 +55,14 @@ button{
     background-color:rgb(7, 93, 111);
     outline-style: none !important;
     font-size : 20px;
+    margin : 10px;
 }
 
 .buttons{
     display: flex;
     flex-wrap: wrap;
     width : 600px;
-    justify-content: space-evenly;
+    justify-content: space-around;
 }
 
 .activated{

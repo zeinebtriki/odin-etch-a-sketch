@@ -1,6 +1,7 @@
 let dimension = 16;
 let plainColor = "rgb(28, 43, 137)";
 let randomize = false;
+let interactiveOpacity = false;
 
 const container = document.querySelector(".container");
 
@@ -15,6 +16,12 @@ randomizeBtn.addEventListener('click',(e) => {
     randomize = !randomize;
     e.target.classList.toggle("activated");
 });
+
+const opacityBtn = document.querySelector("#opacity-btn");
+opacityBtn.addEventListener('click',(e) => {
+    interactiveOpacity = !interactiveOpacity;
+    e.target.classList.toggle("activated");
+})
 
 function resetSketch(e){
     destroyGrid();
@@ -52,16 +59,34 @@ function generateGrid(nb){
 
 function visitSquare(e){
     if(!e.target.classList.contains("visited")){
-        e.target.classList.add("visited");
-        if(randomize){
-            e.target.style.backgroundColor=randomColorRGB();
-        }
-        else{
-            e.target.style.backgroundColor=plainColor;
-        }
+        
+        if(interactiveOpacity) 
+            e.target.style.opacity = 0.1;
+        else 
+            e.target.style.opacity = 1;
 
+        e.target.classList.add("visited");
+
+        if(randomize)
+            e.target.style.backgroundColor=randomColorRGB();
+        else
+            e.target.style.backgroundColor=plainColor;
+        
+    }  
+    else if (interactiveOpacity) {
+        const currenOp = e.target.style.opacity;
+
+        if(currenOp==1) 
+            e.target.style.opacity = 1;
+        else 
+            e.target.style.opacity = ((e.target.style.opacity)*10+1)/10;
     }
     
+}
+
+function updateOpacity(e){
+    
+
 }
 
 function randomColorRGB(){
